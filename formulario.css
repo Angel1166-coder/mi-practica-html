@@ -1,0 +1,104 @@
+/* RESET */
+* {
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+/* Cuerpo */
+body {
+    font-family: 'Segoe UI', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f4f8;
+    color: #333;
+    line-height: 1.5;
+}
+
+/* Encabezado */
+header {
+    background-color: #00a1b6;
+    color: white;
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+/*Formulario*/
+.formulario {
+    background-color: white;
+    width: 90%;
+    max-width: 450px;
+    margin: 2rem auto;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/*Etiqueta generales*/
+.formulario label{
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+}
+
+/*campos de entrada y select*/
+.formulario input[type="text"],
+.formulario input[type="email"],
+.formulario input[type="edad"],
+.formulario select{
+    width: 100%;
+    padding: 0.6rem;
+    margin-bottom: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+/*Efecto focus*/
+.formulario input:focus,
+.formulario select:focus{
+    outline: none;
+    border-color: #0077b6;
+    box-shadow: 0 0 4px rgba(0, 161, 182, 0.4);
+}
+
+/*Grupo de opciones (radio/checkbox)*/
+.Intereses{
+    margin-bottom: 1rem;
+}
+
+.Intereses p{
+    font-weight: bold;
+    margin-bottom: 0.4rem;
+}
+
+.Intereses label{
+    display:block;
+    font-weight: normal;
+    margin-bottom: 0.3rem;
+}
+
+/*Botón*/
+.formulario button{
+    width: 100%;
+    background-color: #0082b6;
+    color: white;
+    border: none;
+    padding: 0.8rem;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3 ease;
+}
+
+/*Hover del botón*/
+.formulario button:hover {
+    background-color: #00b4d8;
+}
+
+/* Pie */
+footer {
+    text-align: center;
+    background-color: #02818a;
+    color: white;
+    padding: 1rem;
+    font-size: 0.9rem;
+}

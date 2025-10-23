@@ -1,0 +1,72 @@
+/* 1️⃣ Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* <-- Completa */
+}
+
+/* 2️⃣ Estilos generales del cuerpo */
+body {
+    font-family: 'Arial Narrow Bold', sans-serif; /* Elige una familia de fuentes */
+    background-color: hsl(180, 100%, 95%), 100%, 85%); /* Usa un color claro */
+    color: #333;
+    line-height: 1.6;
+}
+
+/* 3️⃣ Encabezado */
+header {
+    background-color: #009bb6; /* Usa un color azul o similar */
+    color: #2b2b2b; /* Color de texto */
+    text-align: center; /* Alinea el texto al centro */
+    padding: 2rem 1rem;
+}
+
+/* 4️⃣ Tarjeta principal */
+.sobremi {
+    background-color: hsl(189, 100%, 81%); /* Fondo de la tarjeta */
+    width: 80%;
+    max-width: 600px;
+    margin: 2rem auto;
+    padding: 1.5rem;
+    border-radius: 50px; /* Bordes redondeados */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1); /* Agrega sombra a la tarjeta */
+    transition: transform 0.3s ease;
+}
+
+/* 5️⃣ Efecto hover en la tarjeta */
+.sobremi:hover {
+    transform: scale(1.03); /* Haz que crezca ligeramente */
+}
+
+/* 6️⃣ Título dentro de la tarjeta */
+.sobremi h2 {
+    color: #00161d; /* Usa un color relacionado con el header */
+    margin-bottom: 1rem;
+}
+
+/* 7️⃣ Botón */
+.sobremi button {
+    background-color: #69dcff;
+    color: #000;
+    border: none;
+    padding: 0.5rem 1.2rem;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: #26c2ff; /* Haz que el color cambie suavemente */
+}
+
+/* 8️⃣ Efecto hover en el botón */
+.sobremi button:hover {
+    background-color: #00a3b8;
+}
+
+/* 9️⃣ Pie de página */
+footer {
+    text-align: center;
+    background-color: #009bb6;
+    color: white;
+    padding: 1rem;
+    margin-top: 2rem;
+    font-size: 0.9rem;
+}

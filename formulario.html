@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+ <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Angel Isaac Velardes Herrera">
+    <meta name="date" content="20/10/2025">
+    <meta name="description" content="formulario">
+    <meta name="keywords" content="formulario, web, html">
+    <link rel="stylesheet" href="formulario.css">
+    <title>Formulario</title>
+ </head>
+ <body>
+    <header>
+        <h1>Registro de Usuario</h1>
+        <p>Por favor completa tus datos para poder ingresar</p>
+        <nav>
+            <a href="index.html">Inicio </a>|
+            <a href="formulario.html">Formulario </a> </a>|
+            <a href="sobremi.html">Sobre mi </a>|
+        </nav>
+    </header>
+
+    <main>
+        <form class="formulario">
+
+            <!-- Datos personales -->
+            <label for="nombre">Nombre Completo</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre completo aqui">
+            
+            <label for="email">Correo electrónico</label>
+            <input type="email" id="email" name="email" placeholder="Ejemplo@Gmail.com">
+
+            <label for="password">Edad</label>
+            <input type="edad" id="password" name="password" placeholder="Ingrese su edad">
+
+            <!-- Seleccion de carrera -->
+            <label for="carrera">Genero</label>
+            <select id="carrera" name="carrera">
+                <option value="Genero">Opciones:</option>
+                <option value="Genero">Masculino</option>
+                <option value="Genero">Femenino</option>
+                <option value="Genero">Otro</option>
+                <option value="Genero">Prefiero no decir</option>
+            </select>
+
+            <!-- Radio Buttons -->
+            <div class="Intereses">
+                <p>Formato preferido para leer</p>
+                <label><input type="radio" name="Formato" value="Libro Fisico">Libro Fisico</label>
+                <label><input type="radio" name="Formato" value="Libro electronico">Libro Electronico</label>
+                <label><input type="radio" name="Formato" value="Libro AudioLibro">AudioLibro</label>
+            </div>
+
+            <!-- Checkboxes -->
+            <div class="Intereses">
+                <p>Áreas de interes</p>
+                    <label><input type="checkbox" name="interes" value="Ficcion">Ficcion</label>
+                    <label><input type="checkbox" name="interes" value="Ciencia Ficcion">Ciencia Ficcion</label>
+                    <label><input type="checkbox" name="interes" value="Fantasia">Fantasia</label>
+                    <label><input type="checkbox" name="interes" value="Realismo Magico">Realismo Magico</label>
+                    <label><input type="checkbox" name="interes" value="Historia">Historia</label>
+                    <label><input type="checkbox" name="interes" value="No Ficcion">No Ficcion</label>
+                    <label><input type="checkbox" name="interes" value="Romance">Romance</label>
+            </div>
+
+            <button type="submit">Registrarme</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>2025 © - Angel Isaac</p>
+    </footer>
+ </body>
+</html>
